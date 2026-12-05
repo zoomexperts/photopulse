@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ==============================================================================
+  File:        Info.plist
+  App:         PhotoPulse
+  Version:     2.0.6 (Build 2026.11.26)
+  Date/Time:   Thursday, November 26, 2026 at 1:35 PM EST
+  Description: Complete macOS application bundle metadata, platform/architecture
+               declarations for LaunchServices/Finder/Dock launching, and Apple
+               Photos Library privacy usage declaration.
+  ==============================================================================
+-->
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>PhotoPulse</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.local.PhotoPulse.v206</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>PhotoPulse</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.6</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleSupportedPlatforms</key>
+    <array>
+        <string>MacOSX</string>
+    </array>
+    <key>CFBundleVersion</key>
+    <string>2026.11.26.1335</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.photography</string>
+    <key>LSArchitecturePriority</key>
+    <array>
+        <string>arm64</string>
+    </array>
+    <key>LSMinimumSystemVersion</key>
+    <string>15.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>PhotoPulse needs access to your Photo Library to detect duplicate photos, categorize images locally, and organize them into synced albums.</string>
+</dict>
+</plist>
